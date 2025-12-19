@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ghibli Wishlist</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar">
+        <div class="logo">
+          <h2>Wishlist</h2>
+        </div>
+        <nav>
+          <a href="#" class="nav-item" data-page="all-films">
+            <span class="icon">🎬</span>
+            <span>All Films</span>
+          </a>
+          <a href="#" class="nav-item active" data-page="wishlist">
+            <span class="icon">⭐</span>
+            <span>Wishlist</span>
+          </a>
+          <a href="#" class="nav-item" data-page="settings">
+            <span class="icon">⚙️</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <div id="all-films-page" class="page">
+          <h1 class="page-title">All Ghibli Films</h1>
+          <div id="all-films-container" class="wishlist-grid">
+            <div class="loading">Loading films...</div>
+          </div>
+        </div>
+
+        <div id="wishlist-page" class="page active">
+          <h1 class="page-title">Your Wishlist</h1>
+          <div id="wishlist-container" class="wishlist-grid"></div>
+          <div id="empty-state" class="empty-state">
+            <p>
+              Wishlist kamu masih kosong. Klik "All Films" untuk menambahkan!
+            </p>
+          </div>
+        </div>
+
+        <div id="settings-page" class="page">
+          <h1 class="page-title">Settings</h1>
+          <div class="settings-container">
+            <div class="setting-section">
+              <h3>Ubah Jam Device</h3>
+              <div class="time-inputs">
+                <label>
+                  Jam Saat Ini:
+                  <input
+                    type="number"
+                    id="current-hour"
+                    min="0"
+                    max="23"
+                    value="12"
+                  />
+                </label>
+                <label>
+                  Menit:
+                  <input
+                    type="number"
+                    id="current-minute"
+                    min="0"
+                    max="59"
+                    value="0"
+                  />
+                </label>
+              </div>
+              <button id="save-time" class="btn-save">Simpan Jam</button>
+              <div class="info-box">
+                <p>
+                  <strong>Dark Mode:</strong> Aktif jika pukul 18:00 (6 PM)
+                  sampai 06:00 (6 AM)
+                </p>
+                <p>
+                  <strong>Light Mode:</strong> Aktif jika pukul 06:00 (6 AM)
+                  sampai 18:00 (6 PM)
+                </p>
+                <p class="small-text">
+                  Ubah jam device di atas untuk mengubah waktu sistem
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
